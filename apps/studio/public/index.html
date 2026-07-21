@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Book-to-Video Studio</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">ITDO INTERNAL TOOL</p>
+        <h1>Book-to-Video Studio</h1>
+      </div>
+      <div class="topbar-actions">
+        <button id="save-project" class="primary">保存</button>
+        <button id="export-package">投稿パッケージ出力</button>
+        <button id="open-motion-canvas">Motion Canvas</button>
+      </div>
+    </header>
+
+    <section class="import-bar" aria-label="書籍インポート">
+      <label>
+        ソース
+        <select id="source-select"></select>
+      </label>
+      <label>
+        希望時間（分・任意）
+        <input id="target-minutes" type="number" min="1" max="60" step="0.5" placeholder="8" />
+      </label>
+      <button id="import-source" class="primary">章を取り込む</button>
+      <span id="status-text" role="status">初期化中</span>
+    </section>
+
+    <main class="workspace">
+      <aside class="source-pane pane">
+        <div class="pane-header">
+          <h2>原文</h2>
+          <span id="source-path" class="muted"></span>
+        </div>
+        <pre id="source-content" tabindex="0">ソースを選択してください。</pre>
+      </aside>
+
+      <section class="scene-pane pane">
+        <div class="pane-header">
+          <div>
+            <h2 id="project-title">シーン</h2>
+            <span id="project-summary" class="muted"></span>
+          </div>
+          <button id="add-scene">シーン追加</button>
+        </div>
+        <div id="scene-list" class="scene-list"></div>
+      </section>
+
+      <section class="editor-pane pane">
+        <div class="pane-header">
+          <h2>編集・プレビュー</h2>
+        </div>
+        <div id="empty-editor" class="empty-state">編集するシーンを選択してください。</div>
+        <div id="scene-editor" hidden>
+          <div id="video-preview" class="video-preview" aria-label="シーンプレビュー"></div>
+
+          <form id="scene-form">
+            <div class="form-row two-columns">
+              <label>
+                種類
+                <select id="scene-kind">
+                  <option value="title">title</option>
+                  <option value="section">section</option>
+                  <option value="bullets">bullets</option>
+                  <option value="code">code</option>
+                  <option value="diagram">diagram</option>
+                  <option value="summary">summary</option>
+                </select>
+              </label>
+              <label>
+                尺（秒）
+                <input id="scene-duration" type="number" min="1" max="120" step="0.1" />
+              </label>
+            </div>
+
+            <label>
+              タイトル
+              <input id="scene-title" type="text" />
+            </label>
+
+            <label>
+              ナレーション
+              <textarea id="scene-narration" rows="6"></textarea>
+            </label>
+
+            <label>
+              表示本文
+              <textarea id="scene-body" rows="4"></textarea>
+            </label>
+
+            <label>
+              箇条書き（1行1項目）
+              <textarea id="scene-bullets" rows="4"></textarea>
+            </label>
+
+            <label>
+              コード
+              <textarea id="scene-code" rows="8" spellcheck="false"></textarea>
+            </label>
+
+            <label>
+              図解アセット
+              <input id="scene-asset" type="text" placeholder="assets/diagram.svg" />
+            </label>
+
+            <p id="source-reference" class="source-reference"></p>
+            <div class="form-actions">
+              <button id="move-up" type="button">上へ</button>
+              <button id="move-down" type="button">下へ</button>
+              <button id="duplicate-scene" type="button">複製</button>
+              <button id="delete-scene" type="button" class="danger">削除</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="export-dialog">
+      <form method="dialog">
+        <h2>投稿パッケージ</h2>
+        <p id="export-result"></p>
+        <button>閉じる</button>
+      </form>
+    </dialog>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

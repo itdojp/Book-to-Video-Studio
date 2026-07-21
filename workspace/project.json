@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "id": "図解でわかる-linux-基礎-第0章",
+  "title": "図解でわかる Linux 基礎 第0章",
+  "description": "コンピュータ、OS、サーバーの関係を学ぶサンプル章です。",
+  "source": {
+    "kind": "markdown",
+    "path": "sample/chapter-0.md",
+    "hash": "1be1b7ced87211fcd6b0df954f632931b12ea1484f86685367ea96cdd7042f4f",
+    "importedAt": "2026-07-21T19:53:58.077Z",
+    "root": "workspace/sources"
+  },
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "theme": {
+    "background": "#0f172a",
+    "surface": "#172033",
+    "foreground": "#f8fafc",
+    "muted": "#cbd5e1",
+    "accent": "#38bdf8",
+    "fontFamily": "Noto Sans JP, sans-serif",
+    "codeFontFamily": "Noto Sans Mono CJK JP, monospace"
+  },
+  "voice": {
+    "provider": "none",
+    "leadSilenceSeconds": 0.4,
+    "tailSilenceSeconds": 0.4
+  },
+  "scenes": [
+    {
+      "kind": "title",
+      "title": "図解でわかる Linux 基礎 第0章",
+      "body": "コンピュータ、OS、サーバーの関係を学ぶサンプル章です。",
+      "narration": "図解でわかる Linux 基礎 第0章",
+      "source": {
+        "path": "sample/chapter-0.md",
+        "startLine": 6,
+        "endLine": 6,
+        "headingPath": [
+          "図解でわかる Linux 基礎 第0章"
+        ]
+      },
+      "durationSeconds": 4,
+      "id": "scene-001-図解でわかる-linux-基礎-第0章"
+    },
+    {
+      "kind": "section",
+      "title": "図解でわかる Linux 基礎 第0章",
+      "body": "この章では、Linux を学ぶ前提としてコンピュータの構成と OS の役割を確認します。",
+      "narration": "この章では、Linux を学ぶ前提としてコンピュータの構成と OS の役割を確認します。",
+      "source": {
+        "path": "sample/chapter-0.md",
+        "startLine": 8,
+        "endLine": 8,
+        "headingPath": [
+          "図解でわかる Linux 基礎 第0章"
+        ]
+      },
+      "id": "scene-002-図解でわかる-linux-基礎-第0章",
+      "durationSeconds": 6.67
+    },
+    {
+      "kind": "section",
+      "title": "PC の中身",
+      "narration": "PC の中身",
+      "source": {
+        "path": "sample/chapter-0.md",
+        "startLine": 10,
+        "endLine": 10,
+        "headingPath": [
+          "図解でわかる Linux 基礎 第0章",
+          "PC の中身"
+        ]
+      },
+      "durationSeconds": 3.5,
+      "id": "scene-003-pc-の中身"
+    },
+    {
+      "kind": "section",
+      "title": "PC の中身",
+      "body": "PC は主に CPU、メモリ、ストレージで構成されます。CPU は計算を担当し、メモリは処理中のデータを保持します。ストレージはデータを長期間保存します。",
+      "narration": "PC は主に CPU、メモリ、ストレージで構成されます。CPU は計算を担当し、メモリは処理中のデータを保持します。ストレージはデータを長期間保存します。",
+      "source": {
+        "path": "sample/chapter-0.md",
+        "startLine": 12,
+        "endLine": 12,
+        "headingPath": [
+          "図解でわかる Linux 基礎 第0章",
+          "PC の中身"
+        ]
+      },
+      "id": "scene-004-pc-の中身",
+      "durationSeconds": 11.07
+    },
+    {
+      "kind": "bullets",
+      "title": "PC の中身",
+      "bullets": [
+        "CPU は命令を実行する",
+        "メモリは作業中のデータを保持する",
+        "ストレージはデータを保存する"
+      ],
+      "narration": "CPU は命令を実行する。メモリは作業中のデータを保持する。ストレージはデータを保存する。",
+      "source": {
+        "path": "sample/chapter-0.md",
+        "startLine": 14,
+        "endLine": 16,
+        "headingPath": [
+          "図解でわかる Linux 基礎 第0章",
+          "PC の中身"
+        ]
+      },
+      "id": "scene-005-pc-の中身",
+      "durationSeconds": 7.07
+    },
+    {
+      "kind": "diagram",
+      "title": "PC の中身",
+      "narration": "書籍内の図解",
+      "visual": {
+        "asset": "assets/generated-5f906ebfb5ea8cea.svg",
+        "alt": "書籍内の図解",
+        "fit": "contain"
+      },
+      "source": {
+        "path": "sample/chapter-0.md",
+        "startLine": 18,
+        "endLine": 27,
+        "headingPath": [
+          "図解でわかる Linux 基礎 第0章",
+          "PC の中身"
+        ]
+      },
+      "durationSeconds": 6,
+      "id": "scene-006-pc-の中身"
+    },
+    {
+      "kind": "section",
+      "title": "OS の役割",
+      "narration": "OS の役割",
+      "source": {
+        "path": "sample/chapter-0.md",
+        "startLine": 29,
+        "endLine": 29,
+        "headingPath": [
+          "図解でわかる Linux 基礎 第0章",
+          "OS の役割"
+        ]
+      },
+      "durationSeconds": 3.5,
+      "id": "scene-007-os-の役割"
+    },
+    {
+      "kind": "section",
+      "title": "OS の役割",
+      "body": "OS はアプリケーションとハードウェアの間に入り、CPU、メモリ、ストレージなどの資源を管理します。",
+      "narration": "OS はアプリケーションとハードウェアの間に入り、CPU、メモリ、ストレージなどの資源を管理します。",
+      "source": {
+        "path": "sample/chapter-0.md",
+        "startLine": 31,
+        "endLine": 31,
+        "headingPath": [
+          "図解でわかる Linux 基礎 第0章",
+          "OS の役割"
+        ]
+      },
+      "id": "scene-008-os-の役割",
+      "durationSeconds": 7.73
+    },
+    {
+      "kind": "code",
+      "title": "OS の役割",
+      "narration": "OS の役割のコード例です。",
+      "code": {
+        "language": "bash",
+        "text": "uname -a\ncat /etc/os-release"
+      },
+      "source": {
+        "path": "sample/chapter-0.md",
+        "startLine": 33,
+        "endLine": 36,
+        "headingPath": [
+          "図解でわかる Linux 基礎 第0章",
+          "OS の役割"
+        ]
+      },
+      "durationSeconds": 6,
+      "id": "scene-009-os-の役割"
+    },
+    {
+      "kind": "section",
+      "title": "サーバーとは",
+      "narration": "サーバーとは",
+      "source": {
+        "path": "sample/chapter-0.md",
+        "startLine": 38,
+        "endLine": 38,
+        "headingPath": [
+          "図解でわかる Linux 基礎 第0章",
+          "サーバーとは"
+        ]
+      },
+      "durationSeconds": 3.5,
+      "id": "scene-010-サーバーとは"
+    },
+    {
+      "kind": "section",
+      "title": "サーバーとは",
+      "body": "サーバーは、ネットワークを通じて他のコンピュータへ機能や情報を提供するコンピュータです。",
+      "narration": "サーバーは、ネットワークを通じて他のコンピュータへ機能や情報を提供するコンピュータです。",
+      "source": {
+        "path": "sample/chapter-0.md",
+        "startLine": 40,
+        "endLine": 40,
+        "headingPath": [
+          "図解でわかる Linux 基礎 第0章",
+          "サーバーとは"
+        ]
+      },
+      "id": "scene-011-サーバーとは",
+      "durationSeconds": 7.07
+    },
+    {
+      "kind": "summary",
+      "title": "まとめ",
+      "bullets": [
+        "PC の中身",
+        "OS の役割",
+        "サーバーとは"
+      ],
+      "narration": "PC の中身、OS の役割、サーバーとはについて説明しました。",
+      "source": {
+        "path": "sample/chapter-0.md",
+        "startLine": 40,
+        "endLine": 40,
+        "headingPath": [
+          "まとめ"
+        ]
+      },
+      "id": "scene-012-まとめ",
+      "durationSeconds": 5.07
+    }
+  ],
+  "credits": [],
+  "tags": []
+}
