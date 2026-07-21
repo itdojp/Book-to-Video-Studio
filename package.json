@@ -1,0 +1,35 @@
+{
+  "name": "@itdo/book-to-video-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local authoring studio for turning structured technical books into Motion Canvas video projects.",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "studio": "node --experimental-strip-types apps/studio/server.ts",
+    "import": "node --experimental-strip-types scripts/import-book.ts",
+    "import:sample": "node --experimental-strip-types scripts/import-book.ts --source sample/chapter-0.md --output workspace/project.json",
+    "voice": "node --experimental-strip-types scripts/synthesize-voicevox.ts",
+    "export": "node --experimental-strip-types scripts/export-package.ts",
+    "video": "vite --config apps/renderer/vite.config.ts --port 9000",
+    "video:build": "tsc -p apps/renderer/tsconfig.json && vite build --config apps/renderer/vite.config.ts",
+    "test": "node --experimental-strip-types --test packages/core/test/*.test.ts",
+    "check:syntax": "node --experimental-strip-types --check apps/studio/server.ts && node --check apps/studio/public/app.js",
+    "check": "npm run test && npm run check:syntax",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@motion-canvas/2d": "3.17.2",
+    "@motion-canvas/core": "3.17.2",
+    "@motion-canvas/ffmpeg": "3.17.2"
+  },
+  "devDependencies": {
+    "@motion-canvas/ui": "3.17.2",
+    "@motion-canvas/vite-plugin": "3.17.2",
+    "typescript": "5.7.3",
+    "vite": "4.5.14",
+    "@types/node": "^22.15.0"
+  }
+}

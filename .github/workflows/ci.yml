@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - run: npm run check
+      - run: npm run typecheck
+
+  renderer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - run: npm run import:sample
+      - name: Build renderer
+        run: |
+          npm run video:build > renderer-build.log 2>&1 || {
+            cat renderer-build.log
+            exit 1
+          }
+      - name: Upload renderer build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: renderer-build-log
+          path: renderer-build.log
+          retention-days: 7

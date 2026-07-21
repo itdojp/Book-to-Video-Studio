@@ -1,0 +1,13 @@
+node_modules/
+dist/
+output/
+.motion-canvas/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+workspace/audio/
+workspace/public/audio/*.wav
+workspace/public/audio/*.mp3
+workspace/public/assets/generated-*
